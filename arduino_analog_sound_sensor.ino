@@ -1,4 +1,4 @@
-//git clone https://github.com/Majdawad88/arduino_analog_sound_sensor.git
+//git clone https://github.com/Majdawad88/arduino_analog_sound_sensor_serial.git
 
 int pin = A0;
 int val = 0; 
@@ -13,3 +13,4 @@ void loop() {
   Serial.println(val);
   delay(200);
 }
+
